@@ -1,0 +1,146 @@
+
+body{
+background-color: #010010;
+ 
+}
+.navbar{
+  padding: 0;
+}
+.container-fluid{
+  min-height: 50px;
+  background-color: #010010;
+}
+.nav-link{
+  color: white;
+  margin-left: 10px;
+}
+.nav-link:hover{
+color: #0be6fe;
+}
+.nav-link.nav-link.active{
+color: white;
+}
+.nav-link.active:hover{
+color: #0be6fe;
+}
+.navbar-toggler-icon{
+  background-image: url(bars-solid-full.svg);
+}
+.navbar-brand{
+color: white;
+}
+.navbar-brand:hover{
+color: #0be6fe;
+}
+.nav-link{
+margin-top: 10px;
+}
+.anc{
+margin-left: 420px;
+}
+.navbar-brand{
+margin-left: 100px;
+margin-top: 10px;
+}
+.icons{
+margin-top: 20px;
+margin-left: 200px;
+}
+.head1{
+
+  font-size: 50px;
+   font-weight: 650;
+  background: linear-gradient(90deg, #ff3cc7, #5b8cff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-top: 100px;
+
+}
+.head2{
+  font-size: 50px;
+  font-weight: 650;
+  color:white;
+}
+.parg1{
+color: white;
+margin-top: 20px;
+}
+.img1{
+width: 1000px;
+margin-left: 390px;
+margin-top: 70px;
+border: #010010 solid;
+}
+
+button {
+  padding: 10px 18px;
+  margin: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #2563eb; 
+  color: white;
+  transition: 
+    background-color 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+    position: relative;
+    bottom: 230px;
+    right: 610px;
+}
+
+
+button:hover {
+  background-color: #1e40af;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+/* الخلفية */
+.overlay1 {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+/* المودال */
+.modal1 {
+    background: #fff;
+    padding: 25px;
+    width: 350px;
+    border-radius: 12px;
+    position: relative;
+
+    transform: scale(0.8);
+    transition: transform 0.3s ease;
+}
+
+/* زر الإغلاق */
+.close1 {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 18px;
+}
+
+/* الحالة النشطة */
+.overlay1.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.overlay1.active .modal1 {
+    transform: scale(1);
+}
